@@ -1,3 +1,4 @@
 firmware/target
 *backups/
 *.FCBak
+PCB/Keyboard-PCB-backups/
