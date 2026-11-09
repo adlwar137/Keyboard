@@ -550,7 +550,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "Keyboard-PCB-Minimal.step",
+      "step": "Keyboard-PCB.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
